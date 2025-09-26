@@ -6,14 +6,14 @@ tags:
   - Teaching
   - Data
   - ML
-references: 
-aliases: 
-crossposts: 
+references:
+aliases:
+crossposts:
 publishedOn: 2025-09-19
 editedOn: 2025-09-19
 authors:
   - "[[Yoann Poupart]]"
-readingTime: 
+readingTime: 1
 image: /assets/images/data-science_thumbnail.png
 description: TL;DR> Resources for the practical sessions of the data science course at Sorbonne University.
 ---

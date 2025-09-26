@@ -4,14 +4,14 @@ tldr: Resources for the practical sessions of the course on web technologies at 
 tags:
   - Dev
   - Teaching
-references: 
-aliases: 
-crossposts: 
+references:
+aliases:
+crossposts:
 publishedOn: 2025-04-03
 editedOn: 2025-04-03
 authors:
   - "[[Yoann Poupart]]"
-readingTime: 
+readingTime: 1
 image: /assets/images/web-tech_thumbnail.webp
 description: TL;DR> Resources for the practical sessions of the course on web technologies at Sorbonne University.
 ---
