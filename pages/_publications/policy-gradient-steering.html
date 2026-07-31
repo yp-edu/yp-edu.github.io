@@ -1,0 +1,115 @@
+---
+title: "Policy Gradient Steering: Interventions from Behavioral Objectives"
+tldr: Policy Gradient Steering turns scalar feedback on trajectories into removable activation interventions, using policy gradients to assign credit to the actions that produced the desired behavior.
+tags:
+  - XAI
+  - MARL
+  - Chess
+references:
+aliases:
+crossposts:
+publishedOn: 2026-07-30
+editedOn: 2026-07-31
+authors:
+  - "[[Yoann Poupart]]"
+readingTime: 15
+image: /assets/publications/images/policy-gradient-steering_method.png
+description: Policy Gradient Steering constructs temporary, scalable, and composable activation interventions from behavioral objectives while keeping the base policy frozen.
+---
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">Policy Gradient Steering: Interventions from Behavioral Objectives</h1>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?user=hX7LNgUAAAAJ" target="_blank" rel="noopener noreferrer">Yoann Poupart</a>,
+            </span>
+            <span class="author-block">
+              <a href="https://scholar.google.com/citations?user=Cala-wwAAAAJ" target="_blank" rel="noopener noreferrer">Aurélie Beynier</a>,
+            </span>
+            <span class="author-block">
+              <a href="https://scholar.google.fr/citations?user=aTh7cOcAAAAJ" target="_blank" rel="noopener noreferrer">Nicolas Maudet</a>
+            </span>
+          </div>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              LIP6, Sorbonne University
+              <br>arXiv preprint
+            </span>
+          </div>
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="https://arxiv.org/pdf/2607.27574" target="_blank" rel="noopener noreferrer"
+                class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+
+              <span class="link-block">
+                <a href="https://arxiv.org/abs/2607.27574" target="_blank" rel="noopener noreferrer"
+                class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span>
+
+              <span class="link-block">
+                <a href="https://github.com/Xmaster6y/policy-gradient-steering" target="_blank" rel="noopener noreferrer"
+                class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fab fa-github"></i>
+                  </span>
+                  <span>GitHub</span>
+                </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Activation steering has emerged in large language models as a lightweight alternative for dynamically changing a model's behavior at inference time. However, we show that existing steering methods fail to steer even a simple policy in a two-route gridworld environment. To address this limitation, we propose Policy Gradient Steering (PGS), which formulates steering as a reinforcement learning problem. PGS accumulates gradients of a temporary behavioral objective over a small set of rollouts or demonstrations to construct a removable task vector. We first demonstrate the calibration and reversibility of PGS in a two-route gridworld environment. Using chess puzzles, we then evaluate independently fitted PGS vectors both in isolation and in combination, finding that compatible tactical objectives accumulate constructively. Finally, in competitive football, we show that PGS can alter specific team behaviors and that its effects transfer across opponents. Together, these results show that policy gradients provide a natural interface for constructing temporary and composable behavioral adaptations across diverse decision-making domains.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered has-text-centered">
+        <div class="column">
+          <h2 class="title is-3">Policy Gradient Steering</h2>
+          <figure>
+            <img src="/assets/publications/images/policy-gradient-steering_method.png"
+              alt="Policy Gradient Steering overview: trajectory feedback produces an activation gradient that is accumulated into a steering vector and added to a frozen policy"
+              width="90%">
+            <figcaption class="subtitle has-text-centered">
+              Activation gradients from a small batch of scored trajectories are accumulated into a removable steering vector.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
